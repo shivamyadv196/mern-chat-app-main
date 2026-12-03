@@ -1,28 +1,59 @@
+
 const MessageSkeleton = () => {
-  const skeletonMessages = Array(6).fill(null);
   return (
-    <div className="flex-1 overflow-y-auto p-4 space-y-4">
-      {skeletonMessages.map((_, index) => (
-        <div
-          key={index}
-          className={`chat ${index % 2 === 0 ? "chat-start" : "chat-end"}`}
-        >
-          <div className="chat-image avatar">
-            <div className="size-10 rounded-full">
-              <div className="skeleton w-full h-full rounded-full" />
-            </div>
-          </div>
+    <div className="flex h-full flex-col gap-6 overflow-hidden p-4 sm:p-6">
+      {/* Date separator */}
+      <div className="flex justify-center">
+        <div className="h-6 w-24 animate-pulse rounded-full bg-white/[0.05]" />
+      </div>
 
-          <div className="chat-header mb-1">
-            <div className="skeleton h-4 w-16" />
-          </div>
+      {/* Incoming message */}
+      <div className="flex items-end gap-2">
+        <div className="size-8 shrink-0 animate-pulse rounded-full bg-white/[0.07]" />
 
-          <div className="chat-bubble bg-transparent p-0">
-            <div className="skeleton h-16 w-[200px]" />
-          </div>
+        <div className="max-w-[70%] space-y-2">
+          <div className="h-16 w-48 animate-pulse rounded-2xl bg-white/[0.06]" />
+          <div className="h-3 w-12 animate-pulse rounded bg-white/[0.05]" />
         </div>
-      ))}
+      </div>
+
+      {/* Outgoing message */}
+      <div className="flex justify-end">
+        <div className="max-w-[70%] space-y-2">
+          <div className="h-20 w-56 animate-pulse rounded-2xl bg-violet-500/10" />
+          <div className="ml-auto h-3 w-12 animate-pulse rounded bg-white/[0.05]" />
+        </div>
+      </div>
+
+      {/* Incoming message */}
+      <div className="flex items-end gap-2">
+        <div className="size-8 shrink-0 animate-pulse rounded-full bg-white/[0.07]" />
+
+        <div className="space-y-2">
+          <div className="h-12 w-36 animate-pulse rounded-2xl bg-white/[0.06]" />
+          <div className="h-3 w-12 animate-pulse rounded bg-white/[0.05]" />
+        </div>
+      </div>
+
+      {/* Outgoing message */}
+      <div className="flex justify-end">
+        <div className="space-y-2">
+          <div className="h-14 w-44 animate-pulse rounded-2xl bg-violet-500/10" />
+          <div className="ml-auto h-3 w-12 animate-pulse rounded bg-white/[0.05]" />
+        </div>
+      </div>
+
+      {/* Incoming message */}
+      <div className="flex items-end gap-2">
+        <div className="size-8 shrink-0 animate-pulse rounded-full bg-white/[0.07]" />
+
+        <div className="space-y-2">
+          <div className="h-24 w-52 animate-pulse rounded-2xl bg-white/[0.06]" />
+          <div className="h-3 w-12 animate-pulse rounded bg-white/[0.05]" />
+        </div>
+      </div>
     </div>
   );
 };
+
 export default MessageSkeleton;
