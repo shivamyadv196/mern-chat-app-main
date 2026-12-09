@@ -104,6 +104,52 @@ Secure user login and account registration with email and password.
 
 <br><br>
 
+### 🟢 Online Status & Typing Indicator
+
+<br><br>
+
+Displays users' online availability and real-time typing status.
+
+<br><br>
+
+<img width="1600" height="871" alt="WhatsApp Image 2026-12-09 at 5 56 23 PM" src="https://github.com/user-attachments/assets/02127399-6606-4251-976d-5bdd9392a799" />
+
+<br><br>
+
+### ✓✓ Message Status & Read Receipts
+
+<br><br>
+
+WhatsApp-style message status indicators showing message progress:
+
+✓ Single Grey Tick – Message sent.
+
+✓✓ Double Grey Tick – Message delivered.
+
+✓✓ Double Blue Tick – Message read.
+
+<br><br>
+
+<img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/d0bf28ec-6563-4574-9728-e867ef74f295" />
+
+<br><br>
+
+### 📎 Media & Attachment Sharing
+
+<br><br>
+
+
+<img width="952" height="972" alt="WhatsApp Image 2026-12-09 at 5 58 22 PM" src="https://github.com/user-attachments/assets/30dc5f99-db17-4d72-8ceb-84b308fb1603" />
+
+<br><br>
+
+Supports sharing media attachments through the chat interface.
+
+<br><br>
+
+<img width="1600" height="810" alt="WhatsApp Image 2026-12-09 at 6 00 26 PM" src="https://github.com/user-attachments/assets/1f69462c-5ffa-423b-ae7c-033de0389669" />
+
+
 ### 👤 User Profile & Account Menu
 
 <br><br>
@@ -115,6 +161,7 @@ Secure user login and account registration with email and password.
 <img width="951" height="987" alt="image" src="https://github.com/user-attachments/assets/acf6a182-718e-4962-8cf7-aaa9c9c329d8" />
 
 <br><br>
+
 
 ### 🖼️ Profile Management & Avatar Update
 
