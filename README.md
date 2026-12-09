@@ -250,7 +250,7 @@ Clear conversation history with a confirmation prompt before deletion.
 
 <img width="963" height="965" alt="image" src="https://github.com/user-attachments/assets/2b12af94-f8f9-42fc-9282-0c5fd6c630d6" />
 
-<br><br>
+<br>
 
 <img width="1600" height="807" alt="image" src="https://github.com/user-attachments/assets/c777521f-aaec-4f0f-991f-a0af126c837f" />
 
