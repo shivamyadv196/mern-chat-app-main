@@ -68,11 +68,11 @@ npm install
 
 Configure the required environment variables and start the frontend and backend servers.
 
-### Project Screenshots & Features
+## Project Screenshots & Features
 
 
 
-### 🔐 User Authentication – Login & Registration
+##3 🔐 User Authentication – Login & Registration
 
 Secure user login and account registration with email and password.
 <img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/5b6916ec-317b-40b4-8a7b-02feca5e8ec5" />
