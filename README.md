@@ -74,13 +74,15 @@ Configure the required environment variables and start the frontend and backend 
 
 ## 🔐 User Authentication – Login & Registration
 
-Secure user login and account registration with email and password.
 <img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/5b6916ec-317b-40b4-8a7b-02feca5e8ec5" />
+
+Secure user login and account registration with email and password.
 
 <img width="1600" height="822" alt="image" src="https://github.com/user-attachments/assets/0b329993-6d0c-4438-8ad8-868267a45b13" />
 
 
 ### 💬 Chat Dashboard & User List
+
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/ef4ba7ef-d7b5-472c-8e91-97ec64fe92cd" />
 
  Displays registered users, online/offline status, and contact search functionality.
@@ -102,6 +104,7 @@ Allows users to view their profile information and update their profile picture.
 <img width="947" height="987" alt="image" src="https://github.com/user-attachments/assets/8e0eebcd-21d8-46fa-a778-df2c7558c973" />
 
 ###  😊 Message Reactions
+
 <img width="938" height="977" alt="image" src="https://github.com/user-attachments/assets/f1b26092-0797-401d-8b65-07163b7f2233" />
 
 React to messages using emojis to make conversations more interactive.
