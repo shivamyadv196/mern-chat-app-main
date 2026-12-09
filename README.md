@@ -243,7 +243,7 @@ Forward existing messages to other users with a simple action.
 
 <img width="946" height="962" alt="image" src="https://github.com/user-attachments/assets/87091c43-9ab1-4743-8084-b740cc2d08dd" />
 
-<br>
+<br><br>
 
 Clear conversation history with a confirmation prompt before deletion.
 
