@@ -145,6 +145,7 @@ Supports sharing media attachments through the chat interface.
 
 <img width="1600" height="810" alt="WhatsApp Image 2026-12-09 at 6 00 26 PM" src="https://github.com/user-attachments/assets/1f69462c-5ffa-423b-ae7c-033de0389669" />
 
+<br>
 
 ### 👤 User Profile & Account Menu
 
